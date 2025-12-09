@@ -1,0 +1,37 @@
+{
+    "config": {
+        "name": "Joseph Zamora",
+        "course_number": "CIS Python Programming",
+        "course_description": "CIS Python Programming",
+        "profile_info": "Tell us something about yourself.",
+        "linkedin": "https://www.linkedin.com/in/britt-rios-ellis-58597119/",
+        "theme": "quartz",
+        "profile_image": "/static/project_images/3aff13e6-4b7b-4364-8a79-8291f20f7ea2.jpg"
+    },
+    "projects": [
+        {
+            "id": 1765245045395,
+            "image": "/static/project_images/29889f08-51f5-4584-bddd-3b24b1a04a19.jpg",
+            "title": "Timesheet Tracker",
+            "website_url": "https://github.com/Heljumper117/timesheet-tracker",
+            "github_url": "https://github.com/Heljumper117/timesheet-tracker.git",
+            "description": "Timesheet Tracker is a simple Flask web application that lets users record daily work hours, projects, and notes. The dashboard shows all entries, and a summary page aggregates total hours and hours per project."
+        },
+        {
+            "id": 1765245127944,
+            "image": "/static/project_images/ebb45550-d072-412c-bff8-299e659f5a70.webp",
+            "title": "Travel Budget Calculator",
+            "website_url": "https://github.com/Heljumper117/travel-budget-calculator",
+            "github_url": "https://github.com/Heljumper117/travel-budget-calculator.git",
+            "description": "Travel Budget Calculator is a Flask application that estimates the fuel cost of a road trip. Users enter the trip distance, their vehicle's miles-per-gallon (MPG), and the current gas price per gallon to get an estimated fuel cost."
+        },
+        {
+            "id": 1765245228813,
+            "image": "/static/project_images/1cd89842-f5a4-4529-bb8b-c6620929ce35.jpg",
+            "title": "Zamora Recipes",
+            "website_url": "https://github.com/Heljumper117/Zamora-recipes",
+            "github_url": "https://github.com/Heljumper117/Zamora-recipes.git",
+            "description": "Zamora Recipes is a simple Flask web application for collecting and browsing family recipes. The homepage shows a list of recipes, each recipe has its own detail page, and there is a form to add new recipes."
+        }
+    ]
+}
